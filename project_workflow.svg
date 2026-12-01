@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560" role="img" aria-labelledby="title desc">
+  <title id="title">Proposed workflow for the traffic signal optimisation project</title>
+  <desc id="desc">A conceptual workflow connecting the Mumbai study area and GIS data to two-phase and four-phase scenarios, simulation, performance measures, and a comparison-based recommendation. To be checked against the actual project report.</desc>
+  <rect width="1400" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#526579"/></marker>
+    <style>
+      .heading{font:700 25px Arial,sans-serif;fill:#15283d}.sub{font:14px Arial,sans-serif;fill:#526579}
+      .box{fill:#f5f8fb;stroke:#486581;stroke-width:2;rx:16}
+      .scenario{fill:#fef8ed;stroke:#a66a21;stroke-width:2;rx:16}
+      .final{fill:#eef7f1;stroke:#3c7a57;stroke-width:2;rx:16}
+      .label{font:700 18px Arial,sans-serif;fill:#18324a;text-anchor:middle}
+      .detail{font:14px Arial,sans-serif;fill:#40566d;text-anchor:middle}
+      .line{stroke:#526579;stroke-width:3;fill:none;marker-end:url(#arrow)}
+      .note{font:italic 13px Arial,sans-serif;fill:#7b4a16}
+    </style>
+  </defs>
+  <text x="700" y="48" class="heading" text-anchor="middle">Traffic Signal Optimisation — Proposed Project Workflow</text>
+  <text x="700" y="75" class="sub" text-anchor="middle">Conceptual visual reconstructed from the repository file names; validate against the report and model files</text>
+
+  <rect x="45" y="190" width="205" height="145" class="box"/>
+  <text x="147" y="232" class="label">Study area</text>
+  <text x="147" y="260" class="detail">Mumbai crossing</text>
+  <text x="147" y="283" class="detail">Site context + junction</text>
+  <text x="147" y="306" class="detail">geometry</text>
+
+  <rect x="310" y="190" width="205" height="145" class="box"/>
+  <text x="412" y="232" class="label">GIS inputs</text>
+  <text x="412" y="260" class="detail">Maps PDF</text>
+  <text x="412" y="283" class="detail">Shapefile layers</text>
+  <text x="412" y="306" class="detail">Road / approach context</text>
+
+  <rect x="585" y="125" width="220" height="125" class="scenario"/>
+  <text x="695" y="168" class="label">2-phase case</text>
+  <text x="695" y="197" class="detail">Signal program + inputs</text>
+  <text x="695" y="220" class="detail">Verify from archive</text>
+
+  <rect x="585" y="300" width="220" height="125" class="scenario"/>
+  <text x="695" y="343" class="label">4-phase case</text>
+  <text x="695" y="372" class="detail">Signal program + inputs</text>
+  <text x="695" y="395" class="detail">Verify from archive</text>
+
+  <rect x="875" y="190" width="205" height="145" class="box"/>
+  <text x="977" y="232" class="label">Traffic analysis</text>
+  <text x="977" y="260" class="detail">Run both cases</text>
+  <text x="977" y="283" class="detail">Use matched demand</text>
+  <text x="977" y="306" class="detail">and settings</text>
+
+  <rect x="1150" y="190" width="205" height="145" class="final"/>
+  <text x="1252" y="232" class="label">Compare + decide</text>
+  <text x="1252" y="260" class="detail">Delay • queues</text>
+  <text x="1252" y="283" class="detail">Throughput • travel time</text>
+  <text x="1252" y="306" class="detail">Safety + recommendation</text>
+
+  <path d="M250 262 H302" class="line"/>
+  <path d="M515 262 H550 V187 H577" class="line"/>
+  <path d="M550 262 V362 H577" class="line"/>
+  <path d="M805 187 H840 V262 H867" class="line"/>
+  <path d="M805 362 H840 V262" class="line"/>
+  <path d="M1080 262 H1142" class="line"/>
+
+  <text x="700" y="500" class="note" text-anchor="middle">Do not populate the comparison with assumed values: use measured outputs from the two simulation cases.</text>
+</svg>
