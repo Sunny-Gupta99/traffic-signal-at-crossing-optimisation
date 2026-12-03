@@ -86,12 +86,4 @@ Before concluding that one scenario is better, verify that both cases use the sa
 - output definitions and measurement locations.
 Also explain how pedestrian movements, turning conflicts, amber/all-red intervals, and intergreen or clearance times are represented. Operational efficiency should not be discussed separately from traffic safety.
 Software and reproducibility
-Please name the actual software and version used in the report (for example, SUMO only if it was genuinely used). Add the exact steps to extract the archives, open the model, run each case, and export the metrics. Include configuration files or scripts where possible so another student can reproduce the runs.
-Known documentation issues to fix
-- The previous README had an unfinished project-overview sentence.
-- It referred to Abaqus modelling and ODB results, which appear unrelated to a traffic-signal study and should be removed unless the project genuinely used Abaqus for a documented subtask.
-- It mentioned SUMO but did not identify the simulation configuration, network, route, demand, or output files in the visible repository listing. Confirm the software before making that claim.
-- The linked external “ODB Results” item should be checked. Replace it with a clearly named link to the relevant traffic-simulation outputs, or remove it if it belongs to another project.
-Team and references
-Add the team members, course/department, supervisor, submission date, and full references used in the report here. Credit map, traffic-count, and shapefile sources explicitly.
 
